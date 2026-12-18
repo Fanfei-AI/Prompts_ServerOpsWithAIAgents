@@ -1,0 +1,6 @@
+# Only the public prompt, README, license and this file are tracked.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/服务器运维通用提示词.md
